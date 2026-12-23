@@ -1,13 +1,13 @@
 {
-  "_설명": "각 값에 인스타 게시물 주소(https://로 시작)를 넣으면 QR이 그 주소로 연결됩니다. 비어 있으면 안내 페이지가 열립니다.",
+  "_설명": "각 값의 https:// 주소로 QR이 연결됩니다. 기본값은 story/ 폴더의 전문 페이지입니다. 비우면 안내 페이지가 열립니다.",
   "pending_message": "곧 공개됩니다.",
   "links": {
-    "godoghan": "",
-    "saunasaurus": "",
-    "usana": "",
-    "ilsan-hwangto": "",
-    "kontex": "",
-    "eongsu": "",
-    "jibap": ""
+    "godoghan": "https://royalnco.github.io/go/story/godoghan.html",
+    "saunasaurus": "https://royalnco.github.io/go/story/saunasaurus.html",
+    "usana": "https://royalnco.github.io/go/story/usana.html",
+    "ilsan-hwangto": "https://royalnco.github.io/go/story/ilsan-hwangto.html",
+    "kontex": "https://royalnco.github.io/go/story/kontex.html",
+    "eongsu": "https://royalnco.github.io/go/story/eongsu.html",
+    "jibap": "https://royalnco.github.io/go/story/jibap.html"
   }
 }
